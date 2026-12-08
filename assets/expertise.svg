@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030816"/><stop offset="1" stop-color="#071a45"/></linearGradient>
+<filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6" stop-opacity="0"/><stop offset=".5" stop-color="#7DD3FC"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient><style>.m{font-family:'Courier New',Consolas,'DejaVu Sans Mono',monospace;font-weight:700}.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.cd{animation:up .6s ease-out both}@keyframes up{from{opacity:0;transform:translateY(16px)}}
+.sw{animation:sw 3s ease-in-out infinite}@keyframes sw{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(var(--w));opacity:0}}
+.ic{animation:ic 3s ease-in-out infinite}@keyframes ic{50%{fill:#1D4ED8;stroke:#7DD3FC}}.ul{transform-origin:40px 0;animation:ul 1.2s ease-out both}@keyframes ul{from{transform:scaleX(0)}}</style></defs>
+<rect width="1200" height="420" rx="14" fill="url(#bg)"/><rect x="1.5" y="1.5" width="1197" height="417" rx="13" fill="none" stroke="#3B82F6" stroke-width="2" opacity=".7"/>
+<text x="40" y="52" class="m" font-size="22" fill="#7DD3FC" filter="url(#g)">// EXPERTISE</text><rect x="40" y="64" width="160" height="3" rx="1.5" fill="#3B82F6" class="ul"/><g class="cd" style="animation-delay:0.00s"><rect x="40" y="96" width="264" height="140" rx="12" fill="#0A1A3F" stroke="#1E40AF"/>
+<rect x="40" y="96" width="80" height="2" fill="url(#sw)" class="sw" style="--w:184px;animation-delay:0.0s"/>
+<circle cx="74" cy="134" r="20" fill="#0B2A66" stroke="#3B82F6" class="ic" style="animation-delay:0.0s"/><text x="74" y="141" text-anchor="middle" class="s" font-size="19" fill="#7DD3FC">◎</text>
+<text x="106" y="140" class="s" font-size="17" font-weight="700" fill="#E0F2FE">Mídia em escala</text>
+<text x="62" y="186" class="m" font-size="14" fill="#93C5FD">Meta · Google · TikTok</text><text x="62" y="210" class="s" font-size="14" fill="#64748B">LinkedIn Ads</text></g><g class="cd" style="animation-delay:0.15s"><rect x="322" y="96" width="264" height="140" rx="12" fill="#0A1A3F" stroke="#1E40AF"/>
+<rect x="322" y="96" width="80" height="2" fill="url(#sw)" class="sw" style="--w:184px;animation-delay:0.5s"/>
+<circle cx="356" cy="134" r="20" fill="#0B2A66" stroke="#3B82F6" class="ic" style="animation-delay:0.3s"/><text x="356" y="141" text-anchor="middle" class="s" font-size="19" fill="#7DD3FC">▲</text>
+<text x="388" y="140" class="s" font-size="17" font-weight="700" fill="#E0F2FE">Growth &amp; Performance</text>
+<text x="344" y="186" class="m" font-size="14" fill="#93C5FD">CPA · ROAS · CTR · CAC</text><text x="344" y="210" class="s" font-size="14" fill="#64748B">na ponta do lápis</text></g><g class="cd" style="animation-delay:0.30s"><rect x="604" y="96" width="264" height="140" rx="12" fill="#0A1A3F" stroke="#1E40AF"/>
+<rect x="604" y="96" width="80" height="2" fill="url(#sw)" class="sw" style="--w:184px;animation-delay:1.0s"/>
+<circle cx="638" cy="134" r="20" fill="#0B2A66" stroke="#3B82F6" class="ic" style="animation-delay:0.6s"/><text x="638" y="141" text-anchor="middle" class="s" font-size="19" fill="#7DD3FC">◈</text>
+<text x="670" y="140" class="s" font-size="17" font-weight="700" fill="#E0F2FE">Análise avançada</text>
+<text x="626" y="186" class="m" font-size="14" fill="#93C5FD">GA4 · Google Tag Manager</text><text x="626" y="210" class="s" font-size="14" fill="#64748B">dado vira decisão</text></g><g class="cd" style="animation-delay:0.45s"><rect x="886" y="96" width="264" height="140" rx="12" fill="#0A1A3F" stroke="#1E40AF"/>
+<rect x="886" y="96" width="80" height="2" fill="url(#sw)" class="sw" style="--w:184px;animation-delay:1.5s"/>
+<circle cx="920" cy="134" r="20" fill="#0B2A66" stroke="#3B82F6" class="ic" style="animation-delay:0.9s"/><text x="920" y="141" text-anchor="middle" class="s" font-size="19" fill="#7DD3FC">⇅</text>
+<text x="952" y="140" class="s" font-size="17" font-weight="700" fill="#E0F2FE">CRO &amp; Funil</text>
+<text x="908" y="186" class="m" font-size="14" fill="#93C5FD">conversão e funis</text><text x="908" y="210" class="s" font-size="14" fill="#64748B">de alta performance</text></g><g class="cd" style="animation-delay:0.60s"><rect x="40" y="256" width="264" height="140" rx="12" fill="#0A1A3F" stroke="#1E40AF"/>
+<rect x="40" y="256" width="80" height="2" fill="url(#sw)" class="sw" style="--w:184px;animation-delay:2.0s"/>
+<circle cx="74" cy="294" r="20" fill="#0B2A66" stroke="#3B82F6" class="ic" style="animation-delay:1.2s"/><text x="74" y="301" text-anchor="middle" class="s" font-size="19" fill="#7DD3FC">♥</text>
+<text x="106" y="300" class="s" font-size="17" font-weight="700" fill="#E0F2FE">CRM &amp; Retenção</text>
+<text x="62" y="346" class="m" font-size="14" fill="#93C5FD">Klaviyo · ActiveCampaign</text><text x="62" y="370" class="s" font-size="14" fill="#64748B">réguas que recompram</text></g><g class="cd" style="animation-delay:0.75s"><rect x="322" y="256" width="264" height="140" rx="12" fill="#0A1A3F" stroke="#1E40AF"/>
+<rect x="322" y="256" width="80" height="2" fill="url(#sw)" class="sw" style="--w:184px;animation-delay:2.5s"/>
+<circle cx="356" cy="294" r="20" fill="#0B2A66" stroke="#3B82F6" class="ic" style="animation-delay:1.5s"/><text x="356" y="301" text-anchor="middle" class="s" font-size="19" fill="#7DD3FC">⚙</text>
+<text x="388" y="300" class="s" font-size="17" font-weight="700" fill="#E0F2FE">Automação de leads</text>
+<text x="344" y="346" class="m" font-size="14" fill="#93C5FD">n8n · webhooks · IA</text><text x="344" y="370" class="s" font-size="14" fill="#64748B">MQL → SQL sem planilha</text></g><g class="cd" style="animation-delay:0.90s"><rect x="604" y="256" width="264" height="140" rx="12" fill="#0A1A3F" stroke="#1E40AF"/>
+<rect x="604" y="256" width="80" height="2" fill="url(#sw)" class="sw" style="--w:184px;animation-delay:3.0s"/>
+<circle cx="638" cy="294" r="20" fill="#0B2A66" stroke="#3B82F6" class="ic" style="animation-delay:1.8s"/><text x="638" y="301" text-anchor="middle" class="s" font-size="19" fill="#7DD3FC">✦</text>
+<text x="670" y="300" class="s" font-size="17" font-weight="700" fill="#E0F2FE">IA &amp; Vibe Coding</text>
+<text x="626" y="346" class="m" font-size="14" fill="#93C5FD">do prompt ao deploy</text><text x="626" y="370" class="s" font-size="14" fill="#64748B">em horas, não semanas</text></g><g class="cd" style="animation-delay:1.05s"><rect x="886" y="256" width="264" height="140" rx="12" fill="#0A1A3F" stroke="#1E40AF"/>
+<rect x="886" y="256" width="80" height="2" fill="url(#sw)" class="sw" style="--w:184px;animation-delay:3.5s"/>
+<circle cx="920" cy="294" r="20" fill="#0B2A66" stroke="#3B82F6" class="ic" style="animation-delay:2.1s"/><text x="920" y="301" text-anchor="middle" class="s" font-size="19" fill="#7DD3FC">▦</text>
+<text x="952" y="300" class="s" font-size="17" font-weight="700" fill="#E0F2FE">LPs &amp; Dashboards</text>
+<text x="908" y="346" class="m" font-size="14" fill="#93C5FD">páginas e painéis</text><text x="908" y="370" class="s" font-size="14" fill="#64748B">construídos com IA</text></g></svg>
